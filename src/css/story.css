@@ -1,0 +1,59 @@
+.story{
+   
+    width: 100%;
+    height: 170px;
+    .story-center{
+        
+        width: 100%;
+        height: 100%;
+         .swiper {
+      width: 70%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-top: 18px;
+      .itemss{
+        width: 100%;
+        height: 100%;
+        
+        img{
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+           outline: 2.5px solid blueviolet;
+           outline-offset: 3px;
+           display: block;
+           margin: 5px auto;
+        }
+        h2{
+            font-size: 13.5px;
+            font-weight: normal;
+            color: black;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            box-orient: vertical;
+            line-clamp: 2;
+            -webkit-line-clamp: 2;
+            overflow: hidden;
+            font-family: var(font-family);
+            margin: 12px auto;
+            line-height: 25px;
+        }
+      }
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+}
+}

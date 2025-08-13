@@ -1,0 +1,41 @@
+.pictures3 {
+  width: 100%;
+  height: 266px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 17px;
+
+  .picture3 {
+    width: 80%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+
+    .img1 {
+      width: 660px;
+
+      height: 100%;
+      border-radius: 17px;
+      img {
+        width: 660px;
+        height: 100%;
+        border-radius: 17px;
+      }
+    }
+    .img2 {
+      width: 660px;
+      height: 100%;
+
+      border-radius: 17px;
+      img {
+        width: 660px;
+        height: 100%;
+        border-radius: 17px;
+      }
+    }
+  }
+}

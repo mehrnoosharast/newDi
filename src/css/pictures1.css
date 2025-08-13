@@ -1,0 +1,71 @@
+.pictures1 {
+  width: 100%;
+  height: 245px;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 13px;
+  
+  
+  
+  .picture1 {
+    width: 100%;
+    height: 100%;
+
+    
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    
+    
+    
+    
+    
+    .img1 {
+      
+     
+      height: 100%;
+      border-radius: 20px;
+      img{
+        width: 322px;
+        height: 241px;
+        border-radius: 17px;
+      }
+    }
+    .img2 {
+      
+      
+      height: 100%;
+      border-radius: 17px;
+       img{
+        width: 322px;
+        height: 241px;
+        border-radius: 17px;
+      }
+      
+    }
+    .img3 {
+      
+      
+      height: 100%;
+      border-radius: 17px;
+       img{
+        width: 322px;
+        height: 241px;
+        border-radius: 17px;
+      }
+    }
+    .img4 {
+     
+     
+      height: 100%;
+      
+       img{
+        width: 322px;
+        height: 241px;
+        border-radius: 17px;
+      }
+    }
+  }
+}

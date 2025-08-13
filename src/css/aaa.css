@@ -1,0 +1,99 @@
+ <!-- #region folder2-->
+        <div class="folder-second">
+        <div class="folder-1">
+          <div class="top">
+            <a href="#"> <h3>کیف و کاور گوشی</h3></a>
+            <p>براساس سلیقه ی شما</p>
+          </div>
+          <div class="bottom">
+            <div class="img1">
+              <a href="#"><img src="./src/images/folder/img1.jpg" alt="" /></a>
+            </div>
+            <div class="img2">
+              <a href="#"><img src="./src/images/folder/img2.jpg" alt="" /></a>
+            </div>
+            <div class="img3">
+              <a href="#"><img src="./src/images/folder/img33.jpg" alt="" /></a>
+            </div>
+            <div class="img4">
+              <a href="#"><img src="./src/images/folder/img44.jpg" alt="" /></a>
+            </div>
+          </div>
+          <div class="bottom-bottom">
+            <p><a href="#">مشاهده</a></p>
+          </div>
+        </div>
+        <div class="folder-2">
+          <div class="top">
+            <a href="#"><h3>گوشی موبایل</h3></a>
+            <p>براساس سلیقه ی شما</p>
+          </div>
+          <div class="bottom">
+            <div class="img1">
+              <a href="#"><img src="./src/images/folder/img55.jpg" alt="" /></a>
+            </div>
+            <div class="img2">
+              <a href="#"><img src="./src/images/folder/img66.jpg" alt="" /></a>
+            </div>
+            <div class="img3">
+              <a href="#"><img src="./src/images/folder/img77.jpg" alt="" /></a>
+            </div>
+            <div class="img4">
+              <a href="#"><img src="./src/images/folder/img88.jpg" alt="" /></a>
+            </div>
+          </div>
+          <div class="bottom-bottom">
+            <p><a href="#">مشاهده</a></p>
+          </div>
+        </div>
+        <div class="folder-3">
+          <div class="top">
+            <a href="#"><h3>هدست و هدفون</h3></a>
+            <p>براساس سلیقه ی شما</p>
+          </div>
+          <div class="bottom">
+            <div class="img1">
+              <a href="#"><img src="./src/images/folder/img31.jpg" alt="" /></a>
+            </div>
+            <div class="img2">
+              <a href="#"><img src="./src/images/folder/img32.jpg" alt="" /></a>
+            </div>
+            <div class="img3">
+              <a href="#"><img src="./src/images/folder/img32.jpg" alt="" /></a>
+            </div>
+            <div class="img4">
+              <a href="#"
+                ><img src="./src/images/folder/img333.jpg" alt=""
+              /></a>
+            </div>
+          </div>
+          <div class="bottom-bottom">
+            <p><a href="#">مشاهده</a></p>
+          </div>
+        </div>
+
+        <div class="folder-4">
+          <div class="top">
+            <a href="#"><h3>زیرپوش مردانه</h3></a>
+            <p>براساس سلیقه ی شما</p>
+          </div>
+          <div class="bottom">
+            <div class="img1">
+              <a href="#"><img src="./src/images/folder/img41.jpg" alt="" /></a>
+            </div>
+            <div class="img2">
+              <a href="#"><img src="./src/images/folder/img42.jpg" alt="" /></a>
+            </div>
+            <div class="img3">
+              <a href="#"><img src="./src/images/folder/img42.jpg" alt="" /></a>
+            </div>
+            <div class="img4">
+              <a href="#"><img src="./src/images/folder/img41.jpg" alt="" /></a>
+            </div>
+          </div>
+          <div class="bottom-bottom">
+            <p><a href="#">مشاهده</a></p>
+          </div>
+        </div>
+      </div>
+       <!-- #endregion folder2-->
